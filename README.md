@@ -48,9 +48,10 @@ Ao final do exercício, o estudante deverá ser capaz de:
 
 
 ## Pontos de Atenção
-O projeto já está pronto para fazer essas modificações?
-Quais modificações você precisou fazer?
-Onde elas foram realizadas?
-Que opções você precisou modificar para implementar o comportamento desejado? Foi necessário adicionar mais arquivos no projeto?
+
+- O projeto já está pronto para fazer essas modificações?
+- Quais modificações você precisou fazer?
+- Onde elas foram realizadas?
+- Que opções você precisou modificar para implementar o comportamento desejado? Foi necessário adicionar mais arquivos no projeto?
 
 
